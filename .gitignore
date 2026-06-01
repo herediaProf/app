@@ -1,0 +1,17 @@
+# Ignorar ambiente virtual do Python
+venv/
+.venv/
+env/
+
+# Ignorar pastas de dependências do React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ignorar variáveis de ambiente locais
+.env
